@@ -1,0 +1,1 @@
+{"flutter":{"platforms":{"android":{"default":{"projectId":"dstp-app","appId":"1:412224731831:android:377bca85a780931ef0eb32","fileOutput":"android/app/google-services.json"}},"dart":{"lib/firebase_options.dart":{"projectId":"dstp-app","configurations":{"android":"1:412224731831:android:377bca85a780931ef0eb32","web":"1:412224731831:web:a1e93cf0782fd790f0eb32"}}}}}}

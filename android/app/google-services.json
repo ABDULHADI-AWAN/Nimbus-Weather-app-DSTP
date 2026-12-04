@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "412224731831",
+    "project_id": "dstp-app",
+    "storage_bucket": "dstp-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:412224731831:android:377bca85a780931ef0eb32",
+        "android_client_info": {
+          "package_name": "com.example.newproject"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDgtVR9ZFk6hBaJBJsaQofJP0EidIaTAFE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
